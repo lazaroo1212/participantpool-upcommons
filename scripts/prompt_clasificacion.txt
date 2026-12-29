@@ -1,0 +1,16 @@
+Lee el archivo muestra_1000.csv de esta carpeta (columnas: id, year, language, type, title, subjects, abstract, url, categoria, comentario). Son 1.000 resúmenes de TFG/TFM de la UPC en catalán, castellano o inglés. Clasifica cada uno en UNA categoría según lo que dice el resumen, sin inferir nada más:
+
+- A1: participantes humanos como eje del trabajo, población general o universitaria (experimento, encuesta a estudiantes, test de usabilidad con usuarios).
+- A2: participantes en una parte secundaria (validación), población general o universitaria.
+- B: hay personas pero NO son población general/universitaria (pacientes, menores, empleados de una empresa, expertos o profesionales concretos).
+- C: no hay participantes humanos (simulación, diseño, hardware, código, estructuras, datasets o redes sociales ya existentes).
+- D: no se puede decidir con el resumen.
+
+Reglas: si dudas entre A y B por la población, pon D. «Validado por expertos» es B. «Validado por usuarios» sin más es A2. «Usuarios» solo como destinatarios, sin pruebas con personas, es C. Datos de personas ya existentes cuentan como C.
+
+Cómo trabajar:
+1. Procesa el archivo en tandas de 50 filas. Lee cada resumen de verdad; NO uses scripts de palabras clave ni expresiones regulares para decidir.
+2. Antes de cada tanda, comprueba qué IDs faltan para no repetir ni saltarte ninguno. Si clasificacion.csv ya existe, continúa desde la primera fila que falte.
+3. Después de cada tanda, añade las filas a clasificacion.csv con las columnas id, categoria, comentario. El comentario debe ser una cita textual de un máximo de 25 palabras del resumen que justifique la decisión.
+4. Al terminar, comprueba con un script que hay 1.000 filas, que los IDs coinciden con los del archivo de origen sin repeticiones y que todas las categorías son A1, A2, B, C o D.
+5. Muestra los recuentos por categoría y p = (A1 + A2) / 1000 con su intervalo de confianza de Wilson al 95 %. Indica también p mínimo = (A1 + A2) / 1000 y p máximo = (A1 + A2 + D) / 1000.

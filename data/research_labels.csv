@@ -1,0 +1,1001 @@
+id,year,language,type,url,model_category,final_category
+1,2022,eng,Article,https://hdl.handle.net/2117/383522,D,C
+2,2024,eng,Article,https://hdl.handle.net/2117/406369,C,C
+3,2023,eng,Article,https://hdl.handle.net/2117/379523,D,SR
+4,2024,eng,Conference report,https://hdl.handle.net/2117/451839,C,C
+5,2022,eng,Article,https://hdl.handle.net/2117/376765,C,C
+6,2023,eng,Conference lecture,https://hdl.handle.net/2117/430564,D,A2
+7,2025,eng,Article,https://arxiv.org/pdf/2503.23464,C,C
+8,2025,eng,Article,https://hdl.handle.net/2117/431774,C,C
+9,2024,eng,Article,https://hdl.handle.net/2117/419501,C,C
+10,2024,eng,Article,https://hdl.handle.net/2117/415335,C,C
+11,2025,eng,Article,https://pubmed.ncbi.nlm.nih.gov/39793142/,C,C
+12,2022,eng,Conference report,https://hdl.handle.net/2117/386393,A1,A1
+13,2022,eng,Article,https://hdl.handle.net/2117/375601,C,C
+14,2024,eng,Article,https://hdl.handle.net/2117/416840,C,C
+15,2024,eng,Article,https://hdl.handle.net/2117/413430,C,C
+16,2023,eng,Article,https://hdl.handle.net/2117/387435,B,B
+17,2024,eng,Article,https://hdl.handle.net/2117/397291,C,C
+18,2025,eng,Article,https://hdl.handle.net/2117/426354,C,C
+19,2024,eng,Article,https://hdl.handle.net/2117/408117,C,C
+20,2024,eng,Article,https://hdl.handle.net/2117/413353,C,C
+21,2023,eng,Article,https://hdl.handle.net/2117/384879,C,C
+22,2023,eng,Conference report,https://hdl.handle.net/2117/404283,C,C
+23,2023,eng,Article,https://hdl.handle.net/2117/414231,D,C
+24,2024,eng,Article,https://hdl.handle.net/2117/423595,C,C
+25,2023,eng,Conference report,https://laas.hal.science/hal-04206085/file/PaperIROS2023_Evaluation_metrics.pdf,C,C
+26,2024,eng,Conference report,https://hdl.handle.net/2117/427344,C,C
+27,2022,eng,Article,https://hdl.handle.net/2117/376519,C,C
+28,2022,eng,Conference report,https://hdl.handle.net/2117/387892,B,B
+29,2025,eng,Article,https://hdl.handle.net/2117/451002,C,C
+30,2024,spa,Conference lecture,https://hdl.handle.net/2117/413739,C,C
+31,2023,eng,Conference report,https://hdl.handle.net/2117/401602,C,C
+32,2022,eng,Article,https://hdl.handle.net/2117/384062,C,C
+33,2024,eng,Conference report,https://hdl.handle.net/2117/452080,C,C
+34,2024,spa,Conference report,https://hdl.handle.net/2117/422780,C,C
+35,2025,eng,Conference report,https://hdl.handle.net/2117/452710,C,C
+36,2024,eng,Article,https://hdl.handle.net/2117/425456,C,C
+37,2023,eng,Article,https://hdl.handle.net/2117/408810,C,C
+38,2025,spa,Article,https://recyt.fecyt.es/index.php/CyTET/article/view/104698,D,C
+39,2024,eng,Conference report,https://hdl.handle.net/2117/423822,C,C
+40,2024,eng,Article,https://hdl.handle.net/2117/405181,C,C
+41,2023,spa,Conference report,https://hdl.handle.net/2117/409138,D,SR
+42,2023,eng,Article,https://hdl.handle.net/2117/396229,C,C
+43,2023,spa,Conference report,https://hdl.handle.net/2117/396146,D,A2
+44,2024,eng,Article,https://hdl.handle.net/2117/410005,C,C
+45,2025,eng,Article,https://hdl.handle.net/2117/429418,A1,A1
+46,2024,eng,Article,https://hdl.handle.net/2117/418072,B,B
+47,2023,eng,Conference report,https://hdl.handle.net/2117/402628,C,C
+48,2023,eng,Article,https://hdl.handle.net/2117/395534,C,C
+49,2024,eng,Article,https://hdl.handle.net/2117/417425,C,C
+50,2023,eng,Conference report,https://hdl.handle.net/2117/399266,C,C
+51,2023,por,Conference report,https://hdl.handle.net/2117/404309,C,C
+52,2023,eng,Article,https://hdl.handle.net/2117/395016,B,B
+53,2022,cat,Article,http://lamostela.cat/,C,C
+54,2024,eng,Article,https://hdl.handle.net/2117/420929,C,C
+55,2024,cat,Article,https://hdl.handle.net/2117/426571,C,C
+56,2023,eng,Article,https://hdl.handle.net/2117/399120,C,C
+57,2022,eng,Article,https://hdl.handle.net/2117/375610,C,C
+58,2024,spa,Conference report,https://hdl.handle.net/2117/441784,C,C
+59,2023,eng,Article,https://hdl.handle.net/2117/387442,C,C
+60,2024,eng,Article,https://hdl.handle.net/2117/414446,C,C
+61,2022,eng,Article,https://research.tudelft.nl/files/143939379/1_s2.0_S2405896322026246_main.pdf,C,C
+62,2023,eng,Article,https://hdl.handle.net/2117/377155,C,C
+63,2023,eng,Article,https://hdl.handle.net/2117/398450,C,C
+64,2023,eng,Article,https://hdl.handle.net/2117/387401,C,C
+65,2024,eng,Conference report,https://hdl.handle.net/2117/446650,C,C
+66,2024,spa,Article,https://hdl.handle.net/2117/411770,C,C
+67,2023,eng,Conference lecture,https://hdl.handle.net/2117/399131,C,C
+68,2024,eng,Article,https://hdl.handle.net/2117/418099,C,C
+69,2022,eng,Article,https://hdl.handle.net/2117/379587,C,C
+70,2022,eng,Article,https://hdl.handle.net/2117/385462,C,C
+71,2024,eng,Conference report,https://hdl.handle.net/2117/414142,C,C
+72,2022,spa,Article,https://hdl.handle.net/2117/377719,C,C
+73,2024,eng,Conference report,https://hdl.handle.net/2117/425601,C,C
+74,2023,eng,Article,https://hdl.handle.net/2117/389791,C,C
+75,2024,eng,Conference report,https://hdl.handle.net/2117/418576,C,C
+76,2023,eng,Article,https://hdl.handle.net/2117/396348,C,C
+77,2024,eng,Conference report,https://hdl.handle.net/2117/409474,C,C
+78,2023,eng,Conference report,https://hdl.handle.net/2117/407875,C,C
+79,2023,eng,Conference report,https://hdl.handle.net/2117/450786,C,C
+80,2025,eng,Article,https://hdl.handle.net/2117/424909,C,C
+81,2024,eng,Article,https://hdl.handle.net/2117/416829,C,C
+82,2024,spa,Article,https://hdl.handle.net/2117/407405,C,C
+83,2023,eng,Conference lecture,https://hdl.handle.net/2117/406345,C,C
+84,2022,eng,Conference report,https://hdl.handle.net/2117/386404,B,B
+85,2025,eng,Article,https://hdl.handle.net/2117/439242,D,SR
+86,2024,eng,Article,https://hdl.handle.net/2117/427102,C,C
+87,2022,eng,Article,https://hdl.handle.net/2117/377203,C,C
+88,2024,spa,Conference report,https://hdl.handle.net/2117/422663,B,B
+89,2024,eng,Article,https://hdl.handle.net/2117/414124,C,C
+90,2025,eng,Article,https://hdl.handle.net/2117/449563,C,C
+91,2023,eng,Article,https://hdl.handle.net/2117/390930,C,C
+92,2024,cat,Article,https://hdl.handle.net/2117/420807,C,C
+93,2024,spa,Conference report,https://hdl.handle.net/2117/422723,C,C
+94,2023,eng,Article,https://hdl.handle.net/2117/402605,C,C
+95,2024,eng,Article,https://hdl.handle.net/2117/418358,B,B
+96,2025,eng,Article,https://hdl.handle.net/2117/429133,C,C
+97,2024,eng,Conference report,https://hdl.handle.net/2117/422528,C,C
+98,2023,eng,Article,https://hdl.handle.net/2117/422968,C,C
+99,2023,eng,Article,https://hdl.handle.net/2117/390476,C,C
+100,2023,eng,Conference report,https://hdl.handle.net/2117/394814,C,C
+101,2024,eng,Conference lecture,https://hdl.handle.net/2117/418094,C,C
+102,2024,eng,Article,https://hdl.handle.net/2117/427064,C,C
+103,2024,eng,Article,https://hdl.handle.net/2117/409047,C,C
+104,2024,eng,Article,https://hdl.handle.net/2117/424267,C,C
+105,2024,eng,Article,https://hdl.handle.net/2117/411377,C,C
+106,2025,eng,Article,https://hdl.handle.net/2117/442253,C,C
+107,2024,cat,Article,https://hdl.handle.net/2117/419698,C,C
+108,2025,eng,Article,https://hdl.handle.net/2117/428547,C,C
+109,2023,eng,Conference lecture,https://hdl.handle.net/2117/391789,C,C
+110,2023,eng,Article,https://hdl.handle.net/2117/406243,C,C
+111,2024,eng,Article,https://hdl.handle.net/2117/423140,C,C
+112,2022,eng,Article,https://www.researchgate.net/publication/357174157_Mitigation_of_residual_stresses_and_microstructure_homogenization_in_directed_energy_deposition_processes,C,C
+113,2024,eng,Article,https://hdl.handle.net/2117/426774,C,C
+114,2024,eng,Article,https://hdl.handle.net/2117/418544,C,C
+115,2023,eng,Article,https://hdl.handle.net/2117/392773,C,C
+116,2024,eng,Article,https://hdl.handle.net/2117/425726,C,C
+117,2025,eng,Article,https://hdl.handle.net/2117/442384,C,C
+118,2024,eng,Article,https://hdl.handle.net/2117/403826,D,C
+119,2023,eng,Article,https://hdl.handle.net/2117/385051,C,C
+120,2025,eng,Article,https://hdl.handle.net/2117/446557,C,C
+121,2022,spa,Article,https://hdl.handle.net/2117/374030,C,C
+122,2024,eng,Article,https://hdl.handle.net/2117/420624,C,C
+123,2023,eng,Conference lecture,https://hdl.handle.net/2117/406860,C,C
+124,2023,eng,Article,https://hdl.handle.net/2117/396955,C,C
+125,2025,eng,Article,https://hdl.handle.net/2117/426375,C,C
+126,2025,eng,Article,https://hdl.handle.net/2117/451655,C,C
+127,2023,eng,Conference report,https://hdl.handle.net/2117/399776,C,C
+128,2023,eng,Conference report,https://hdl.handle.net/2117/416441,C,C
+129,2024,eng,Article,https://hdl.handle.net/2117/421344,C,C
+130,2023,eng,Conference lecture,https://hdl.handle.net/2117/417735,D,C
+131,2023,eng,Article,https://hdl.handle.net/2117/395498,C,C
+132,2023,eng,Conference report,https://hdl.handle.net/2117/389461,C,C
+133,2025,eng,Article,https://hdl.handle.net/2117/429005,C,C
+134,2025,eng,Article,https://hdl.handle.net/2117/439706,C,C
+135,2023,en|eng,Conference report,https://hdl.handle.net/2117/428135,C,C
+136,2022,eng,Conference report,https://hdl.handle.net/2117/385160,A1,A1
+137,2024,eng,Article,https://hdl.handle.net/2117/414901,C,C
+138,2025,eng,Article,https://hdl.handle.net/2117/442343,B,B
+139,2023,eng,Conference report,https://hdl.handle.net/2117/400843,C,C
+140,2022,eng,Article,https://hdl.handle.net/2117/380778,C,C
+141,2022,eng,Article,https://hdl.handle.net/2117/429899,C,C
+142,2023,eng,Article,https://hdl.handle.net/2117/406182,A1,A2
+143,2022,eng,Article,https://hdl.handle.net/2117/343205,C,C
+144,2024,eng,Article,https://hdl.handle.net/2117/413476,C,C
+145,2024,eng,Article,https://hdl.handle.net/2117/410105,C,C
+146,2024,eng,Article,https://hdl.handle.net/2117/406880,C,C
+147,2025,eng,Article,https://hdl.handle.net/2117/428002,C,C
+148,2022,eng,Article,https://hdl.handle.net/2117/446421,C,C
+149,2023,eng,Article,https://hdl.handle.net/2117/427711,C,C
+150,2024,eng,Conference report,https://hdl.handle.net/2117/433642,C,C
+151,2025,eng,Article,https://hdl.handle.net/2117/430777,C,C
+152,2024,eng,Conference lecture,https://hdl.handle.net/2117/420714,C,C
+153,2024,spa,Conference report,https://hdl.handle.net/2117/422800,D,C
+154,2023,eng,Article,https://hdl.handle.net/2117/406649,C,C
+155,2024,spa,Conference lecture,https://hdl.handle.net/2117/427255,A1,B
+156,2025,eng,Article,https://hdl.handle.net/2117/424019,C,C
+157,2024,eng,Article,https://hdl.handle.net/2117/419393,C,C
+158,2024,eng,Article,https://hdl.handle.net/2117/402457,C,C
+159,2025,cat,Article,https://hdl.handle.net/2117/442517,C,C
+160,2023,eng,Article,https://hdl.handle.net/2117/393826,C,C
+161,2025,eng,Article,https://hdl.handle.net/2117/431874,C,C
+162,2023,eng,Conference lecture,https://hdl.handle.net/2117/421527,C,C
+163,2024,eng,Article,https://hdl.handle.net/2117/410543,C,C
+164,2023,eng,Article,https://hdl.handle.net/2117/387310,B,B
+165,2023,spa,Conference report,https://hdl.handle.net/2117/402678,D,B
+166,2024,eng,Article,https://hdl.handle.net/2117/410418,C,C
+167,2024,eng,Conference report,https://hdl.handle.net/2117/409463,C,C
+168,2025,eng,Article,https://hdl.handle.net/2117/420947,C,C
+169,2023,eng,Conference lecture,https://hdl.handle.net/2117/430554,C,C
+170,2023,eng,Article,https://hdl.handle.net/2117/421590,C,C
+171,2022,spa,Conference lecture,https://hdl.handle.net/2117/375880,C,C
+172,2024,por,Conference report,https://hdl.handle.net/2117/422728,C,C
+173,2023,spa,Conference report,https://hdl.handle.net/2117/396152,D,A1
+174,2024,en|eng,Conference report,https://hdl.handle.net/2117/414769,C,C
+175,2023,eng,Article,https://arxiv.org/abs/2302.02717,D,SR
+176,2022,spa,Conference report,https://hdl.handle.net/2117/375649,A1,B
+177,2023,eng,Article,https://hdl.handle.net/2117/403860,C,C
+178,2025,cat,Article,https://hdl.handle.net/2117/432976,C,C
+179,2023,eng,Article,https://hdl.handle.net/2117/380586,C,C
+180,2023,eng,Article,https://hdl.handle.net/2117/393462,C,C
+181,2023,eng,Article,https://hdl.handle.net/2117/388404,C,C
+182,2024,spa,Conference report,https://hdl.handle.net/2117/422684,C,C
+183,2023,eng,Conference report,https://hdl.handle.net/2117/402098,C,C
+184,2023,eng,Conference report,https://hdl.handle.net/2117/397636,D,C
+185,2023,eng,Article,https://hdl.handle.net/2117/381625,C,C
+186,2025,eng,Article,https://hdl.handle.net/2117/443396,C,C
+187,2024,eng,Conference lecture,https://hdl.handle.net/2117/411543,C,C
+188,2023,eng,Article,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10010953/,B,B
+189,2024,eng,Article,https://hdl.handle.net/2117/424280,C,C
+190,2025,eng,Article,https://hdl.handle.net/2117/418541,A1,A1
+191,2023,eng,Article,https://hdl.handle.net/2117/389723,C,C
+192,2024,eng,Part of book or chapter of book|Conference report,https://hdl.handle.net/2117/426519,C,C
+193,2023,eng,Article,https://hdl.handle.net/2117/392218,C,C
+194,2024,eng,Conference report,https://hdl.handle.net/2117/409450,C,C
+195,2023,eng,Article,https://hdl.handle.net/2117/394671,C,C
+196,2023,eng,Article,https://doi.org/10.48550/arXiv.2303.03841,C,C
+197,2025,eng,Article,https://hdl.handle.net/2117/442635,D,A1
+198,2025,eng,Article,https://hdl.handle.net/2117/443818,D,B
+199,2023,eng,Article,https://hdl.handle.net/2117/399681,C,C
+200,2024,eng,Article,https://arxiv.org/abs/2012.11500v1,C,C
+201,2022,eng,Article,https://hdl.handle.net/2117/384584,C,C
+202,2023,eng,Article,https://hdl.handle.net/2117/427854,C,C
+203,2025,eng,Article,https://hdl.handle.net/2117/422219,A2,A2
+204,2025,eng,Article,https://hdl.handle.net/2117/428834,C,C
+205,2024,eng,Conference lecture,https://hdl.handle.net/2117/409088,D,C
+206,2024,eng,Article,https://arxiv.org/ftp/arxiv/papers/2202/2202.08611.pdf,C,C
+207,2023,eng,Article,https://hdl.handle.net/2117/406502,D,SR
+208,2024,eng,Conference report,https://hdl.handle.net/2117/422472,C,C
+209,2023,eng,Conference report,https://hdl.handle.net/2117/408300,C,C
+210,2023,eng,Article,https://hdl.handle.net/2117/387862,C,C
+211,2022,spa,Conference report,https://hdl.handle.net/2117/375651,D,A1
+212,2023,eng,Conference report,https://hdl.handle.net/2117/450282,C,C
+213,2023,eng,Article,https://hdl.handle.net/2117/396073,C,C
+214,2025,eng,Article,https://hdl.handle.net/2117/442405,C,C
+215,2023,eng,Article,https://hdl.handle.net/2117/390629,C,C
+216,2025,eng,Article,https://hdl.handle.net/2117/449728,C,C
+217,2024,eng,Article,https://hdl.handle.net/2117/422138,C,C
+218,2025,eng,Article,https://hdl.handle.net/2117/428330,C,C
+219,2024,eng,Article,https://hdl.handle.net/2117/428482,C,C
+220,2023,eng,Conference report,https://hdl.handle.net/2117/406671,C,C
+221,2024,eng,Conference report,https://hdl.handle.net/2117/425865,D,SR
+222,2022,spa,Article,https://hdl.handle.net/2117/384353,C,C
+223,2023,eng,Article,https://hdl.handle.net/2117/394802,C,C
+224,2024,eng,Article,https://hdl.handle.net/2117/421119,C,C
+225,2024,eng,Article,https://hdl.handle.net/2117/426600,B,B
+226,2022,eng,Conference report,https://hdl.handle.net/2117/383453,C,C
+227,2024,eng,Article,https://hdl.handle.net/2117/398489,C,C
+228,2022,eng,Conference report,https://hdl.handle.net/2117/391294,D,A1
+229,2024,eng,Article,https://hdl.handle.net/2117/407509,C,C
+230,2024,eng,Article,https://hdl.handle.net/2117/405232,B,B
+231,2023,eng,Article,https://hdl.handle.net/2117/389053,C,C
+232,2023,eng,Article,https://hdl.handle.net/2117/388203,C,C
+233,2025,eng,Article,https://hdl.handle.net/2117/430626,C,C
+234,2025,eng,Article,https://hdl.handle.net/2117/430220,C,C
+235,2023,eng,Article,https://www.researchgate.net/publication/368875860_A_real-time_and_convex_model_for_the_estimation_of_muscle_force_from_surface_electromyographic_signals_in_the_upper_and_lower_limbs,C,C
+236,2024,eng,Article,https://hdl.handle.net/2117/404827,C,C
+237,2024,eng,Conference report,https://hdl.handle.net/2117/426544,C,C
+238,2025,eng,Article,https://hdl.handle.net/2117/421376,C,C
+239,2023,eng,Article,https://hdl.handle.net/2117/395103,C,C
+240,2023,spa,Conference lecture,https://hdl.handle.net/2117/386258,B,B
+241,2024,eng,Article,https://hdl.handle.net/2117/405216,D,A1
+242,2024,eng,Conference lecture,https://hdl.handle.net/2117/419552,C,C
+243,2025,eng,Article,https://hdl.handle.net/2117/429000,C,C
+244,2024,eng,Conference report,https://hdl.handle.net/2117/426776,C,C
+245,2024,eng,Article,https://hdl.handle.net/2117/409399,C,C
+246,2024,eng,Conference report,https://hdl.handle.net/2117/425518,A1,A1
+247,2023,eng,Conference report,https://hdl.handle.net/2117/401894,C,C
+248,2023,eng,Conference report,https://hdl.handle.net/2117/399784,C,C
+249,2023,eng,Article,https://hdl.handle.net/2117/394188,C,C
+250,2025,spa,Article,https://hdl.handle.net/2117/433038,C,C
+251,2023,eng,Article,https://hdl.handle.net/2117/392493,B,B
+252,2022,eng,Article,https://hdl.handle.net/2117/374669,C,C
+253,2023,eng,Article,https://hdl.handle.net/2117/389711,C,C
+254,2025,eng,Article,https://hdl.handle.net/2117/455254,C,C
+255,2025,spa,Article,https://hdl.handle.net/2117/430738,C,C
+256,2025,eng,Article,https://hdl.handle.net/2117/444346,C,C
+257,2024,eng,Conference report,https://hdl.handle.net/2117/427892,C,C
+258,2024,eng,Conference report,https://hdl.handle.net/2117/422050,D,C
+259,2023,eng,Article,https://hdl.handle.net/2117/406437,C,C
+260,2023,eng,Article,https://hdl.handle.net/2117/405154,B,B
+261,2024,eng,Article,https://arxiv.org/abs/2401.04505,C,C
+262,2023,eng,Conference lecture,https://hdl.handle.net/2117/388672,C,C
+263,2024,spa,Conference lecture,https://hdl.handle.net/2117/423205,C,C
+264,2024,spa,Article,https://hdl.handle.net/2117/421325,C,C
+265,2025,eng,Article,https://hdl.handle.net/2117/432988,C,C
+266,2023,eng,Article,https://hdl.handle.net/2117/394747,C,C
+267,2023,spa,Conference report,https://hdl.handle.net/2117/404308,C,C
+268,2024,eng,Article,https://hdl.handle.net/2117/415296,C,C
+269,2023,spa,Article,https://hdl.handle.net/2117/397492,C,C
+270,2024,eng,Article,https://hdl.handle.net/2117/419205,C,C
+271,2023,eng,Article,https://hdl.handle.net/2117/403730,D,C
+272,2024,eng,Article,https://hdl.handle.net/2117/419403,D,SR
+273,2025,eng,Article,https://hdl.handle.net/2117/428034,C,C
+274,2022,eng,Article,https://hdl.handle.net/2117/388721,B,B
+275,2023,eng,Conference report,https://hdl.handle.net/2117/397969,C,C
+276,2024,eng,Article,https://hdl.handle.net/2117/405663,C,C
+277,2022,eng,Conference report,https://hdl.handle.net/2117/385998,A1,B
+278,2025,eng,Article,https://hdl.handle.net/2117/424572,C,C
+279,2023,cat,Conference lecture,https://hdl.handle.net/2117/386531,C,C
+280,2023,eng,Article,https://hdl.handle.net/2117/403024,C,C
+281,2023,eng,Article,https://hdl.handle.net/2117/379759,C,C
+282,2023,eng,Article,https://hdl.handle.net/2117/396240,C,C
+283,2022,eng,Article,https://hdl.handle.net/2117/375849,C,C
+284,2024,spa,Conference report,https://hdl.handle.net/2117/459888,D,C
+285,2024,eng,Article,https://hdl.handle.net/2117/422271,C,C
+286,2023,eng,Article,https://hdl.handle.net/2117/405466,C,C
+287,2022,eng,Article,https://hdl.handle.net/2117/373606,D,SR
+288,2024,eng,Article,https://hdl.handle.net/2117/401907,C,C
+289,2024,eng,Article,https://hdl.handle.net/2117/415552,C,C
+290,2024,eng,Conference report,https://hdl.handle.net/2117/431498,C,C
+291,2024,eng,Article,https://hdl.handle.net/2117/421978,C,C
+292,2023,spa,Article,https://hdl.handle.net/2117/397497,C,C
+293,2023,eng,Conference lecture,https://hdl.handle.net/2117/393044,C,C
+294,2023,spa,Conference report,https://hdl.handle.net/2117/404268,C,C
+295,2023,eng,Article,https://hdl.handle.net/2117/394618,C,C
+296,2023,eng,Conference report,https://hdl.handle.net/2117/403428,C,C
+297,2023,eng,Article,https://hdl.handle.net/2117/390865,C,C
+298,2024,eng,Article,https://hdl.handle.net/2117/410277,C,C
+299,2025,eng,Article,https://hdl.handle.net/2117/442827,A1,B
+300,2022,eng,Article,https://hdl.handle.net/2117/388709,C,C
+301,2023,eng,Article,https://hdl.handle.net/2117/394122,C,C
+302,2023,eng,Article,https://hdl.handle.net/2117/386772,D,C
+303,2025,eng,Article,https://hdl.handle.net/2117/446080,C,C
+304,2023,eng,Conference report,https://hdl.handle.net/2117/397410,C,C
+305,2022,eng,Article,https://hdl.handle.net/2117/377835,C,C
+306,2024,eng,Article,https://hdl.handle.net/2117/424168,C,C
+307,2024,eng,Conference report,https://hdl.handle.net/2117/423507,D,SR
+308,2022,eng,Conference report,https://hdl.handle.net/2117/383425,B,B
+309,2024,eng,Article,https://hdl.handle.net/2117/400082,C,C
+310,2024,eng,Conference report,https://hdl.handle.net/2117/413874,C,C
+311,2024,eng,Article,https://hdl.handle.net/2117/407117,C,C
+312,2025,eng,Article,https://hdl.handle.net/2117/444359,C,C
+313,2022,eng,Conference report,https://hdl.handle.net/2117/387904,B,B
+314,2024,eng,Article,https://hdl.handle.net/2117/429521,C,C
+315,2024,eng,Article,https://hdl.handle.net/2117/404879,C,C
+316,2025,eng,Article,https://hdl.handle.net/2117/406962,C,C
+317,2024,eng,Article,https://www.researchgate.net/publication/377302924_Dissolving-grade_pulp_a_sustainable_source_for_fiber_production,C,C
+318,2022,eng,Conference report,https://hdl.handle.net/2117/386236,C,C
+319,2022,eng,Conference report,https://hdl.handle.net/2117/391314,C,C
+320,2024,eng,Conference report,https://hdl.handle.net/2117/427480,C,C
+321,2023,eng,Article,https://hdl.handle.net/2117/403224,B,B
+322,2022,eng,Article,https://hdl.handle.net/2117/366399,B,B
+323,2023,eng,Article,https://hdl.handle.net/2117/385453,C,C
+324,2023,por,Conference report,https://hdl.handle.net/2117/404328,C,C
+325,2022,eng,Conference report,https://hdl.handle.net/2117/449799,C,C
+326,2024,eng,Article,https://hdl.handle.net/2117/425896,B,B
+327,2023,eng,Article,https://hdl.handle.net/2117/382982,C,C
+328,2023,spa,Article,https://hdl.handle.net/2117/421972,C,C
+329,2024,eng,Article,https://hdl.handle.net/2117/404120,C,C
+330,2023,eng,Article,https://hdl.handle.net/2117/387900,C,C
+331,2024,eng,Article,https://hdl.handle.net/2117/426720,C,C
+332,2025,eng,Article,https://www.sciencedirect.com/science/article/abs/pii/S2214714425014205,C,C
+333,2024,eng,Article,https://hdl.handle.net/2117/416707,A1,B
+334,2024,eng,Conference report,https://hdl.handle.net/2117/415646,C,C
+335,2025,eng,Article,https://hdl.handle.net/2117/427262,C,C
+336,2023,eng,Conference report,https://hdl.handle.net/2117/398163,C,C
+337,2023,eng,Conference lecture,https://hdl.handle.net/2117/394020,C,C
+338,2024,eng,Conference report,https://hdl.handle.net/2117/421351,C,C
+339,2024,eng,Article,https://hdl.handle.net/2117/411666,C,C
+340,2023,cat,Conference lecture,https://hdl.handle.net/2117/393991,B,B
+341,2024,eng,Article,https://hdl.handle.net/2117/424806,C,C
+342,2024,eng,Conference report,https://hdl.handle.net/2117/452395,C,C
+343,2023,eng,Article,https://hdl.handle.net/2117/376799,B,B
+344,2024,eng,Article,https://hdl.handle.net/2117/409053,C,C
+345,2022,eng,Article,https://hdl.handle.net/2117/375904,C,C
+346,2024,eng,Article,https://hdl.handle.net/2117/419075,C,C
+347,2025,eng,Article,https://open-research-europe.ec.europa.eu/articles/5-215,C,C
+348,2022,eng,Conference report,https://hdl.handle.net/2117/385426,A1,A2
+349,2024,spa,Conference report,https://hdl.handle.net/2117/417274,A1,B
+350,2024,spa,Article,https://hdl.handle.net/2117/405629,C,C
+351,2023,eng,Article,https://hdl.handle.net/2117/394941,C,C
+352,2025,eng,Conference report,https://hdl.handle.net/2117/452696,C,C
+353,2023,eng,Conference lecture,https://hdl.handle.net/2117/387725,D,SR
+354,2024,cat,Conference lecture,https://hdl.handle.net/2117/401455,C,C
+355,2024,spa,Conference report,https://hdl.handle.net/2117/422688,C,C
+356,2024,eng,Conference report,https://hdl.handle.net/2117/452421,C,C
+357,2023,eng,Article,https://hdl.handle.net/2117/384530,C,C
+358,2024,eng,Article,https://hdl.handle.net/2117/421358,B,B
+359,2024,eng,Article,https://arxiv.org/abs/2407.16281,C,C
+360,2024,eng,Article,https://hdl.handle.net/2117/403967,C,C
+361,2024,eng,Article,https://scielo.pt/scielo.php?script=sci_serial&pid=0871-018X&lng=en&nrm=iso,C,C
+362,2024,spa,Conference report,https://hdl.handle.net/2117/422730,C,C
+363,2024,eng,Article,https://hdl.handle.net/2117/401704,C,C
+364,2022,eng,Article,https://hdl.handle.net/2117/373656,B,B
+365,2024,eng,Article,https://hdl.handle.net/2117/428167,C,C
+366,2024,eng,Article,https://hdl.handle.net/2117/401582,C,C
+367,2024,eng,Article,https://hdl.handle.net/2117/423110,C,C
+368,2024,eng,Article,https://hdl.handle.net/2117/420806,C,C
+369,2023,cat,Article,https://elmondahir.cat/articles/humans-i-robots-qui-modela-qui/,C,C
+370,2023,eng,Article,https://hdl.handle.net/2117/384840,C,C
+371,2024,eng,Article,https://hdl.handle.net/2117/421266,C,C
+372,2024,spa,Article,https://hdl.handle.net/2117/433733,C,C
+373,2023,eng,Conference report,https://hdl.handle.net/2117/401764,C,C
+374,2023,cat,Article,https://hdl.handle.net/2117/429136,D,C
+375,2023,eng,Conference report,https://hdl.handle.net/2117/400911,C,C
+376,2023,spa,Article,https://hdl.handle.net/2117/390089,C,C
+377,2025,spa,Article,https://hdl.handle.net/2117/428857,C,C
+378,2025,spa,Article,https://hdl.handle.net/2117/433888,C,C
+379,2025,eng,Article,https://hdl.handle.net/2117/438916,C,C
+380,2023,cat,Conference report,https://hdl.handle.net/2117/386578,C,C
+381,2023,eng,Article,https://hdl.handle.net/2117/390702,C,C
+382,2023,eng,Article,https://hdl.handle.net/2117/391870,C,C
+383,2025,eng,Article,https://hdl.handle.net/2117/443847,C,C
+384,2023,spa,Conference report,https://hdl.handle.net/2117/400267,D,SR
+385,2022,eng,Article,https://hdl.handle.net/2117/377780,C,C
+386,2022,eng,Article,https://hdl.handle.net/2117/374486,A1,B
+387,2024,cat,Conference lecture,https://hdl.handle.net/2117/401457,C,C
+388,2024,eng,Article,https://www.researchgate.net/publication/378156953_Magnetoelectric_Dipole_Antenna_Framework_Supporting_Orbital_Angular_Momentum_Modes,C,C
+389,2024,eng,Article,https://hdl.handle.net/2117/406420,C,C
+390,2024,eng,Article,https://arxiv.org/abs/2207.05564,C,C
+391,2025,eng,Article,https://hdl.handle.net/2117/429447,C,C
+392,2024,eng,Article,https://hdl.handle.net/2117/404742,C,C
+393,2023,eng,Article,https://hdl.handle.net/2117/382432,C,C
+394,2022,eng,Conference report,https://hdl.handle.net/2117/385149,A2,B
+395,2022,eng,Conference report,https://hdl.handle.net/2117/383751,A1,B
+396,2024,spa,Article,https://hdl.handle.net/2117/405624,C,C
+397,2025,eng,Article,https://hdl.handle.net/2117/424688,C,C
+398,2024,spa,Conference report,https://hdl.handle.net/2117/422683,C,C
+399,2024,eng,Conference report,https://hdl.handle.net/2117/409824,C,C
+400,2024,eng,Article,https://hdl.handle.net/2117/404809,C,C
+401,2023,eng,Article,https://hdl.handle.net/2117/427842,C,C
+402,2023,spa,Conference lecture,https://hdl.handle.net/2117/407843,C,C
+403,2023,eng,Article,https://hdl.handle.net/2117/396684,C,C
+404,2024,spa,Article,https://hdl.handle.net/2117/405633,C,C
+405,2024,eng,Conference report,https://hdl.handle.net/2117/442393,C,C
+406,2023,eng,Article,https://hdl.handle.net/2117/382079,D,C
+407,2024,eng,Article,https://hdl.handle.net/2117/415297,C,C
+408,2024,eng,Article,https://hdl.handle.net/2117/414186,C,C
+409,2025,eng,Article,https://hdl.handle.net/2117/439782,C,C
+410,2023,spa,Article,https://hdl.handle.net/2117/387194,C,C
+411,2022,eng,Article,https://hdl.handle.net/2117/439453,B,B
+412,2023,spa,Conference report,https://hdl.handle.net/2183/33118,C,C
+413,2022,spa|eng,Article,https://hdl.handle.net/2117/375302,C,C
+414,2022,spa,Article,https://hdl.handle.net/2117/433388,C,C
+415,2023,eng,Article,https://hdl.handle.net/2117/403923,C,C
+416,2025,eng,Article,https://hdl.handle.net/2117/457599,C,C
+417,2023,eng,Article,https://hdl.handle.net/2117/405396,C,C
+418,2024,eng,Article,https://zenodo.org/records/14120989,A1,A1
+419,2023,eng,Article,https://portaldelaciencia.uva.es/documentos/64c85deaacdc402443320446?lang=en,C,C
+420,2025,eng,Article,https://hdl.handle.net/2117/426656,C,C
+421,2025,eng,Article,https://hdl.handle.net/2117/424658,C,C
+422,2023,eng,Article,https://hdl.handle.net/2117/413756,C,C
+423,2024,eng,Article,https://hdl.handle.net/2117/401939,C,C
+424,2025,eng,Article,https://hdl.handle.net/2117/429641,C,C
+425,2022,eng,Conference report,https://hdl.handle.net/2117/384613,C,C
+426,2023,eng,Conference lecture,https://hdl.handle.net/2117/388376,C,C
+427,2023,eng,Conference lecture,https://hdl.handle.net/2117/402847,C,C
+428,2025,eng,Conference report,https://hdl.handle.net/2117/454002,C,C
+429,2025,eng,Article,https://hdl.handle.net/2117/433607,C,C
+430,2022,eng,Article,https://hdl.handle.net/2117/374284,C,C
+431,2022,eng,Article,https://hdl.handle.net/2117/377567,B,B
+432,2023,eng,Article,https://hdl.handle.net/2117/391977,C,C
+433,2025,eng,Article,https://hdl.handle.net/2117/443424,C,C
+434,2023,eng,Conference lecture,https://arrow.tudublin.ie/sefi2023_prapap/65/,A1,B
+435,2024,eng,Article,https://hdl.handle.net/2117/409494,C,C
+436,2024,eng,Article,https://hdl.handle.net/2117/413412,C,C
+437,2024,eng,Conference report,https://hdl.handle.net/2117/441435,C,C
+438,2024,eng,Article,https://hdl.handle.net/2117/406358,C,C
+439,2023,eng,Article,https://hdl.handle.net/2117/400073,C,C
+440,2023,eng,Article,https://hdl.handle.net/2117/403160,C,C
+441,2025,eng,Article,https://hdl.handle.net/2117/428180,C,C
+442,2025,eng,Article,https://hdl.handle.net/2117/439216,C,C
+443,2024,eng,Article,https://hdl.handle.net/2117/423597,C,C
+444,2024,eng,Conference report,https://hdl.handle.net/2117/428415,C,C
+445,2024,eng,Article,https://hdl.handle.net/2117/419427,B,B
+446,2023,eng,Article,https://pubmed.ncbi.nlm.nih.gov/38200796/,C,C
+447,2022,eng,Article,https://hdl.handle.net/2117/375132,C,C
+448,2023,eng,Article,https://hdl.handle.net/2117/413816,D,SR
+449,2023,eng,Article,https://hdl.handle.net/2117/393239,C,C
+450,2025,zho,Article,https://hdl.handle.net/2117/447387,C,C
+451,2025,eng,Article,https://hdl.handle.net/2117/433392,C,C
+452,2025,eng,Article,https://hdl.handle.net/2117/426495,D,C
+453,2024,eng,Conference report,https://hdl.handle.net/2117/419895,C,C
+454,2025,eng,Article,https://hdl.handle.net/2117/460211,C,C
+455,2024,eng,Article,https://hdl.handle.net/2117/417417,A1,B
+456,2024,eng,Conference lecture,https://dmd2024.web.uah.es/files/abstracts/paper_21.pdf,C,C
+457,2024,eng,Article,https://hdl.handle.net/2117/423067,C,C
+458,2022,eng,Article,https://hdl.handle.net/2117/382080,D,B
+459,2024,eng,Article,https://hdl.handle.net/2117/413171,B,B
+460,2023,eng,Conference lecture,https://hdl.handle.net/2117/425888,C,C
+461,2023,eng,Article,https://hdl.handle.net/2117/384652,C,C
+462,2022,spa,Article,https://hdl.handle.net/2117/377331,C,C
+463,2024,eng,Article,https://hdl.handle.net/2117/420961,C,C
+464,2023,eng,Article,https://hdl.handle.net/2117/406161,C,C
+465,2022,eng,Article,https://hdl.handle.net/2117/384888,D,B
+466,2024,eng,Article,https://hdl.handle.net/2117/416518,C,C
+467,2024,spa,Conference report,https://hdl.handle.net/2117/422697,C,C
+468,2024,eng,Article,https://hdl.handle.net/2117/405190,C,C
+469,2023,eng,Conference lecture,https://hdl.handle.net/2117/403761,C,C
+470,2025,eng,Article,https://hdl.handle.net/2117/428300,C,C
+471,2022,eng,Article,https://hdl.handle.net/2117/384877,B,B
+472,2024,eng,Article,https://hdl.handle.net/2117/416992,C,C
+473,2023,eng,Article,https://www.smpalautordera.cat/,C,C
+474,2025,eng,Article,https://hdl.handle.net/2117/446670,C,C
+475,2024,eng,Article,https://hdl.handle.net/2117/427390,D,SR
+476,2023,eng,Article,https://hdl.handle.net/2117/395697,C,C
+477,2024,eng,Article,https://hdl.handle.net/2117/416761,C,C
+478,2024,eng,Article,https://www.scilit.com/publications/e4b43d825a1d144e25d2eb1285ef8891,C,C
+479,2024,spa,Conference report,https://hdl.handle.net/2117/418506,D,A1
+480,2023,spa,Conference report,https://hdl.handle.net/2117/401479,C,C
+481,2024,eng,Conference report,https://hdl.handle.net/2117/452113,B,B
+482,2024,eng,Article,https://hdl.handle.net/2117/417085,A2,A2
+483,2025,eng,Article,https://arxiv.org/abs/2412.20558,C,C
+484,2024,eng,Article,https://hdl.handle.net/2117/424136,C,C
+485,2022,spa,Conference report,https://hdl.handle.net/2117/375621,A1,B
+486,2023,eng,Article,https://hdl.handle.net/2117/403843,D,SR
+487,2024,eng,Article,https://hdl.handle.net/2117/401792,C,C
+488,2024,spa,Conference report,https://hdl.handle.net/2117/417235,A1,A2
+489,2023,eng,Conference report,https://hdl.handle.net/2117/385800,C,C
+490,2024,spa,Article,https://hdl.handle.net/2117/407973,C,C
+491,2023,eng,Article,https://hdl.handle.net/2117/401500,C,C
+492,2025,eng,Article,https://hdl.handle.net/2117/425652,D,SR
+493,2024,spa,Article,https://hdl.handle.net/2117/405627,C,C
+494,2024,eng,Conference report,https://hdl.handle.net/2117/423496,D,SR
+495,2023,eng,Article,https://hdl.handle.net/2117/394739,C,C
+496,2023,eng,Conference report,https://hdl.handle.net/2117/451591,C,C
+497,2023,eng,Article,https://hdl.handle.net/2117/386770,C,C
+498,2024,eng,Article,https://hdl.handle.net/2117/427018,C,C
+499,2023,eng,Conference lecture,https://hdl.handle.net/2117/402795,C,C
+500,2025,eng,Article,https://hdl.handle.net/2117/426856,D,C
+501,2024,eng,Conference report,https://hdl.handle.net/2117/427175,D,C
+502,2023,eng,Article,https://hdl.handle.net/2117/385903,C,C
+503,2024,eng,Article,https://hdl.handle.net/2117/407845,B,B
+504,2022,eng,Conference report,https://hdl.handle.net/2117/387360,A1,B
+505,2025,eng,Article,https://www.researchgate.net/publication/394473668_Conditional_POD_for_predicting_extreme_events_in_turbulent_flow_time_signals,C,C
+506,2022,eng,Article,https://hdl.handle.net/2117/389909,C,C
+507,2022,eng,Article,https://hdl.handle.net/2117/381223,B,B
+508,2023,eng,Article,https://hdl.handle.net/2117/388718,C,C
+509,2023,eng,Article,https://hdl.handle.net/2117/415412,C,C
+510,2023,eng,Article,https://hdl.handle.net/2117/385896,C,C
+511,2024,eng,Article,https://hdl.handle.net/2117/423341,B,B
+512,2023,eng,Article,https://hdl.handle.net/2117/399118,C,C
+513,2024,eng,Article,https://hdl.handle.net/2117/417053,D,SR
+514,2024,eng,Article,https://hdl.handle.net/2117/433751,C,C
+515,2023,eng,Conference lecture,https://hdl.handle.net/2117/454304,C,C
+516,2023,eng,Conference report,https://hdl.handle.net/2117/405544,C,C
+517,2022,eng,Article,https://hdl.handle.net/2117/405011,C,C
+518,2023,eng,Conference report,https://hdl.handle.net/2117/450778,C,C
+519,2023,spa,Conference report,https://hdl.handle.net/2117/404254,B,B
+520,2022,en|eng,Conference report,https://hdl.handle.net/2117/450145,C,C
+521,2024,eng,Conference lecture,https://hdl.handle.net/2117/414798,C,C
+522,2024,eng,Article,https://hdl.handle.net/2117/419792,D,SR
+523,2024,eng,Article,https://hdl.handle.net/2117/401593,C,C
+524,2023,eng,Article,https://hdl.handle.net/2117/386966,C,C
+525,2025,eng,Article,https://hdl.handle.net/2117/446587,B,B
+526,2024,eng,Article,https://www.biorxiv.org/content/10.1101/2022.11.16.516826v1,C,C
+527,2024,eng,Article,https://www.researchgate.net/publication/378970062_Nonlinear_observer_for_online_concentration_estimation_in_vanadium_flow_batteries_based_on_half-cell_voltage_measurements,C,C
+528,2024,eng,Article,https://hdl.handle.net/2117/421370,C,C
+529,2024,eng,Article,https://hdl.handle.net/2117/408123,C,C
+530,2023,eng,Article,https://hdl.handle.net/2117/400976,C,C
+531,2022,eng,Article,https://hdl.handle.net/2117/376281,C,C
+532,2022,eng,Article,https://hdl.handle.net/2117/443507,C,C
+533,2025,eng,Article,https://hdl.handle.net/2117/429141,C,C
+534,2024,eng,Article,https://hdl.handle.net/2117/415647,C,C
+535,2023,eng,Article,https://hdl.handle.net/2117/396049,A1,A2
+536,2024,eng,Article,https://hdl.handle.net/2117/408486,C,C
+537,2025,eng,Article,https://hdl.handle.net/2117/450621,C,C
+538,2023,eng,Article,https://hdl.handle.net/2117/392764,C,C
+539,2025,eng,Article,https://hdl.handle.net/2117/427544,C,C
+540,2024,eng,Article,https://hdl.handle.net/2117/414926,C,C
+541,2023,eng,Article,https://hdl.handle.net/2117/385450,C,C
+542,2025,eng,Article,https://hdl.handle.net/2117/461488,B,B
+543,2024,eng,Article,https://hdl.handle.net/2117/406867,C,C
+544,2025,eng,Article,https://hdl.handle.net/2117/442013,C,C
+545,2024,eng,Article,https://hdl.handle.net/2117/424835,B,B
+546,2023,por,Conference report,https://hdl.handle.net/2117/404330,C,C
+547,2024,eng,Article,https://hdl.handle.net/2117/407243,C,C
+548,2022,eng,Conference report,https://hdl.handle.net/2117/387769,B,B
+549,2023,eng,Article,https://hdl.handle.net/2117/398162,D,C
+550,2023,spa,Conference lecture,https://hdl.handle.net/2117/397590,C,C
+551,2024,eng,Article,https://hdl.handle.net/2117/425125,C,C
+552,2025,eng,Article,https://hdl.handle.net/2117/422489,C,C
+553,2022,eng,Conference report,https://hdl.handle.net/2117/384811,A1,A1
+554,2024,eng,Article,https://hdl.handle.net/2117/413651,C,C
+555,2025,eng,Article,https://hdl.handle.net/2117/429271,C,C
+556,2022,eng,Article,https://hdl.handle.net/2117/376784,C,C
+557,2023,eng,Conference report,https://hdl.handle.net/2117/450592,C,C
+558,2025,eng,Article,https://hdl.handle.net/2117/440587,C,C
+559,2023,eng,Conference report,https://www.semanticscholar.org/paper/Model-Predictive-Control-for-an-LCL-Voltage-Source-Chico-Villegas-Guzm%C3%A1n/3f1e3d8c84eb6dfe4d98380f6867b0d09a5fcb5e,C,C
+560,2024,eng,Conference report,https://hdl.handle.net/2117/427972,C,C
+561,2023,eng,Article,https://hdl.handle.net/2117/377699,C,C
+562,2023,spa,Conference report,https://hdl.handle.net/2117/398965,C,C
+563,2025,eng,Article,https://hdl.handle.net/2117/415693,C,C
+564,2023,eng,Article,https://hdl.handle.net/2117/406479,C,C
+565,2023,spa,Conference report,https://hdl.handle.net/2117/404262,C,C
+566,2025,eng,Article,https://hdl.handle.net/2117/443344,C,C
+567,2022,eng,Article,https://hdl.handle.net/2117/380574,C,C
+568,2023,eng,Article,https://hdl.handle.net/2117/406854,C,C
+569,2023,eng,Article,https://hdl.handle.net/2117/379503,D,A2
+570,2025,eng,Conference report,https://hdl.handle.net/2117/454022,C,C
+571,2023,spa,Article,https://hdl.handle.net/2117/433378,C,C
+572,2024,eng,Article,https://hdl.handle.net/2117/416125,C,C
+573,2023,eng,Conference lecture,https://hdl.handle.net/2117/409555,C,C
+574,2023,eng,Article,https://hdl.handle.net/2117/399384,C,C
+575,2024,eng,Article,https://hdl.handle.net/2117/414047,C,C
+576,2023,spa,Article,https://hdl.handle.net/2117/404819,D,C
+577,2024,por,Conference report,https://hdl.handle.net/2117/422676,C,C
+578,2024,eng,Conference lecture,https://hdl.handle.net/2117/425647,D,C
+579,2024,eng,Article,https://hdl.handle.net/2117/415637,C,C
+580,2024,eng,Conference lecture,https://hdl.handle.net/2117/417342,C,C
+581,2025,eng,Article,https://hdl.handle.net/2117/430642,C,C
+582,2022,spa,Article,https://hdl.handle.net/2117/377726,C,C
+583,2024,por,Conference report,https://hdl.handle.net/2117/422812,C,C
+584,2024,eng,Article,https://hdl.handle.net/2117/417446,C,C
+585,2022,eng,Article,https://hdl.handle.net/2117/373789,C,C
+586,2023,eng,Article,https://hdl.handle.net/2117/388080,C,C
+587,2025,eng,Article,https://hdl.handle.net/2117/439569,C,C
+588,2025,eng,Article,https://hdl.handle.net/2117/430183,C,C
+589,2025,cat,Conference lecture,https://hdl.handle.net/2117/423823,B,B
+590,2025,eng,Article,https://hdl.handle.net/2117/423670,C,C
+591,2024,eng,Conference report,https://hdl.handle.net/2117/452573,C,C
+592,2024,eng,Article,https://hdl.handle.net/2117/414969,C,C
+593,2024,eng,Article,https://hdl.handle.net/2117/410308,C,C
+594,2023,eng,Article,https://hdl.handle.net/2117/385407,C,C
+595,2024,eng,Conference report,https://hdl.handle.net/2117/426191,C,C
+596,2023,spa,Conference report,https://hdl.handle.net/2117/396137,A1,B
+597,2025,eng,Article,https://hdl.handle.net/2117/439177,C,C
+598,2023,eng,Conference report,https://hdl.handle.net/2117/397863,C,C
+599,2024,eng,Article,https://www.tandfonline.com/doi/full/10.1080/23311983.2024.2442182,C,C
+600,2023,eng,Article,https://hdl.handle.net/2117/386184,C,C
+601,2024,eng,Conference report,https://zenodo.org/records/14680287,A1,B
+602,2024,eng,Article,https://hdl.handle.net/2117/415438,C,C
+603,2023,eng,Article,https://hdl.handle.net/2117/393083,D,C
+604,2023,eng,Article,https://hdl.handle.net/2117/443020,C,C
+605,2022,eng,Conference report,https://hdl.handle.net/2117/383619,B,B
+606,2024,eng,Article,https://hdl.handle.net/2117/414968,C,C
+607,2023,eng,Article,https://hdl.handle.net/2117/398340,B,B
+608,2025,eng,Article,https://hdl.handle.net/2117/433434,C,C
+609,2023,eng,Conference report,https://hdl.handle.net/2117/389462,C,C
+610,2023,eng,Article,https://hdl.handle.net/2117/395180,B,B
+611,2023,eng,Article,https://hdl.handle.net/2117/398938,C,C
+612,2023,eng,Article,https://hdl.handle.net/2117/397621,C,C
+613,2023,eng,Conference lecture,https://hdl.handle.net/2117/392812,C,C
+614,2024,spa,Conference lecture,https://hdl.handle.net/2117/401342,C,C
+615,2023,eng,Conference report,https://hdl.handle.net/2117/394766,C,C
+616,2024,cat,Article,https://hdl.handle.net/2117/409900,C,C
+617,2023,pol,Article,https://hdl.handle.net/2117/418070,C,C
+618,2023,eng,Conference report,https://hdl.handle.net/2117/403892,C,C
+619,2023,eng,Article,https://hdl.handle.net/2117/399797,C,C
+620,2023,eng,Conference report,https://figshare.com/articles/conference_contribution/Proceedings_of_the_First_International_Workshop_on_Citizen-Centric_Multi-Agent_Systems_CMAS_23_/23177732/1,C,C
+621,2024,eng,Article,https://hdl.handle.net/2117/409815,C,C
+622,2023,eng,Article,https://arxiv.org/abs/2104.14151,C,C
+623,2023,eng,Article,https://hdl.handle.net/2117/389382,C,C
+624,2024,eng,Conference report,https://hdl.handle.net/2117/426738,C,C
+625,2023,eng,Article,https://hdl.handle.net/2117/387567,C,C
+626,2023,spa,Conference report,https://hdl.handle.net/10317/12893,B,B
+627,2024,eng,Conference report,https://hdl.handle.net/2117/451603,C,C
+628,2024,cat,Conference lecture,https://hdl.handle.net/2117/401433,C,C
+629,2022,eng,Article,https://hdl.handle.net/2117/374377,A1,B
+630,2024,eng,Article,https://hdl.handle.net/2117/405505,C,C
+631,2024,cat,Article,https://www.revistadevic.cat/search/label/fanals,C,C
+632,2023,eng,Conference report,https://www.iri.upc.edu/files/scidoc/2803-Fault-Detection-using-Data-driven-LPV-State-Estimation-based-on-Structural-Analysis-and-ANFIS.pdf,C,C
+633,2023,eng,Article,https://hdl.handle.net/2117/422117,C,C
+634,2023,eng,Conference lecture,https://hdl.handle.net/2117/407743,C,C
+635,2024,spa,Conference report,https://hdl.handle.net/2117/422765,D,A1
+636,2025,eng,Article,https://hdl.handle.net/2117/448934,C,C
+637,2025,eng,Article,https://hdl.handle.net/2117/442277,D,SR
+638,2024,eng,Article,https://hdl.handle.net/2117/405555,C,C
+639,2023,eng,Article,https://hdl.handle.net/2117/393814,C,C
+640,2023,eng,Article,https://hdl.handle.net/2117/405966,C,C
+641,2025,eng,Article,https://hdl.handle.net/2117/427754,C,C
+642,2024,eng,Article,https://hdl.handle.net/2117/427426,C,C
+643,2022,eng,Conference report,https://hdl.handle.net/2117/385598,B,B
+644,2024,eng,Article,https://hdl.handle.net/2117/407196,C,C
+645,2024,eng,Conference report,https://hdl.handle.net/2117/416576,C,C
+646,2024,eng,Article,https://hdl.handle.net/2117/405895,C,C
+647,2024,spa,Conference lecture,https://hdl.handle.net/2117/401439,B,B
+648,2023,eng,Article,https://hdl.handle.net/2117/386539,D,A1
+649,2025,eng,Article,https://arxiv.org/abs/2405.17949,C,C
+650,2022,eng,Article,https://hdl.handle.net/2117/380361,C,C
+651,2024,eng,Conference report,https://hdl.handle.net/2117/427259,C,C
+652,2024,spa,Article,https://hdl.handle.net/2117/421982,C,C
+653,2022,eng,Conference report,https://hdl.handle.net/2117/384299,A1,A2
+654,2024,eng,Conference report,https://hdl.handle.net/2117/452563,C,C
+655,2024,eng,Conference report,https://hdl.handle.net/2117/424644,C,C
+656,2024,eng,Conference lecture,https://hdl.handle.net/2117/432676,C,C
+657,2023,eng,Article,https://hdl.handle.net/2117/394857,C,C
+658,2025,eng,Article,https://hdl.handle.net/2117/432971,C,C
+659,2023,spa,Conference report,https://investigacionypostgrado.fadeu.uc.cl/libro-actas-isuf-h/,C,C
+660,2023,eng,Article,https://arxiv.org/abs/2211.08463,C,C
+661,2024,eng,Article,https://hdl.handle.net/2117/412127,C,C
+662,2023,eng,Conference report,https://hdl.handle.net/2117/387206,C,C
+663,2024,spa,Conference report,https://hdl.handle.net/2117/417284,A1,B
+664,2023,eng,Article,https://hdl.handle.net/2117/382913,C,C
+665,2023,eng,Conference report,https://hdl.handle.net/2117/394832,D,SR
+666,2024,eng,Article,https://hdl.handle.net/2117/415339,C,C
+667,2024,eng,Article,https://ddd.uab.cat/record/300323,D,SR
+668,2024,eng,Article,https://hdl.handle.net/2117/405977,C,C
+669,2024,eng,Article,https://hdl.handle.net/2117/408685,C,C
+670,2023,eng,Article,https://hdl.handle.net/2117/393193,C,C
+671,2023,eng,Article,https://hdl.handle.net/2117/393403,C,C
+672,2023,eng,Article,https://hdl.handle.net/2117/398002,C,C
+673,2024,eng,Conference lecture,https://hdl.handle.net/2117/423060,C,C
+674,2023,spa,Conference report,https://hdl.handle.net/2117/396128,C,C
+675,2022,eng,Article,https://hdl.handle.net/2117/375253,C,C
+676,2025,eng,Conference report,https://hdl.handle.net/2117/454311,C,C
+677,2023,por,Conference report,https://hdl.handle.net/2117/404260,D,C
+678,2025,eng,Article,https://hdl.handle.net/2117/429181,C,C
+679,2024,eng,Article,https://hdl.handle.net/2117/411657,C,C
+680,2023,eng,Article,https://hdl.handle.net/2117/408813,C,C
+681,2024,spa,Conference report,https://hdl.handle.net/2117/422789,C,C
+682,2023,eng,Article,https://hdl.handle.net/2117/406076,C,C
+683,2025,eng,Article,https://hdl.handle.net/2117/428452,D,C
+684,2024,eng,Article,https://hdl.handle.net/2117/416679,C,C
+685,2023,eng,Article,https://hdl.handle.net/2117/414053,C,C
+686,2025,spa,Article,https://hdl.handle.net/2117/455718,C,C
+687,2024,eng,Conference report,https://hdl.handle.net/2117/416717,C,C
+688,2022,eng,Article,https://hdl.handle.net/2117/374736,C,C
+689,2025,eng,Article,https://hdl.handle.net/2117/426771,C,C
+690,2024,eng,Article,https://hdl.handle.net/2117/408850,C,C
+691,2024,cat,Conference lecture,https://hdl.handle.net/2117/401453,C,C
+692,2022,eng,Conference report,https://hdl.handle.net/2117/391119,B,B
+693,2024,spa,Conference report,https://hdl.handle.net/2117/422782,C,C
+694,2023,eng,Article,https://hdl.handle.net/2117/384063,C,C
+695,2023,spa,Conference report,https://hdl.handle.net/2117/396097,A1,A1
+696,2023,eng,Article,https://hdl.handle.net/2117/396967,C,C
+697,2024,eng,Article,https://hdl.handle.net/2117/425074,B,B
+698,2024,eng,Conference report,https://hdl.handle.net/2117/426194,C,C
+699,2025,eng,Article,https://hdl.handle.net/2117/447355,C,C
+700,2023,eng,Conference report,https://hdl.handle.net/2117/402877,C,C
+701,2024,spa,Conference report,https://hdl.handle.net/2117/422804,D,C
+702,2022,eng,Conference report,https://hdl.handle.net/2117/384812,A1,B
+703,2022,eng,Article,https://hdl.handle.net/2117/377487,C,C
+704,2023,eng,Article,https://hdl.handle.net/2117/399766,C,C
+705,2025,eng,Article,https://hdl.handle.net/2117/454092,C,C
+706,2023,eng,Article,https://hdl.handle.net/2117/384909,C,C
+707,2023,spa,Article,https://hdl.handle.net/2117/400314,D,C
+708,2025,spa,Article,https://hdl.handle.net/2117/439476,C,C
+709,2025,eng,Article,https://hdl.handle.net/2117/462271,C,C
+710,2024,eng,Conference lecture,https://hdl.handle.net/2117/423068,C,C
+711,2023,eng,Article,https://hdl.handle.net/2117/386778,C,C
+712,2023,eng,Article,https://hdl.handle.net/2117/387132,C,C
+713,2024,eng,Article,https://arxiv.org/abs/2311.01371,C,C
+714,2023,por,Conference report,https://hdl.handle.net/2117/404234,D,C
+715,2024,eng,Article,https://hdl.handle.net/2117/406441,C,C
+716,2022,spa,Article,https://hdl.handle.net/2117/386464,C,C
+717,2024,eng,Article,https://hdl.handle.net/2117/413831,C,C
+718,2024,eng,Article,https://hdl.handle.net/2117/400838,B,B
+719,2025,eng,Article,https://hdl.handle.net/2117/444001,C,C
+720,2023,eng,Conference report,https://hdl.handle.net/2117/406350,C,C
+721,2025,eng,Article,https://hdl.handle.net/2117/430974,B,B
+722,2023,spa,Conference lecture,https://hdl.handle.net/2117/397572,C,C
+723,2025,eng,Article,https://hdl.handle.net/2117/432908,C,C
+724,2025,eng,Article,https://hdl.handle.net/2117/431886,B,B
+725,2024,eng,Article,https://hdl.handle.net/2117/408145,C,C
+726,2025,eng,Article,https://hdl.handle.net/2117/428306,C,C
+727,2023,eng,Article,https://hdl.handle.net/2117/387135,C,C
+728,2024,eng,Article,https://www.researchgate.net/publication/380205671_Sizing_requirements_of_the_photovoltaic_charging_station_for_small_electrical_vehicles,C,C
+729,2023,spa,Article,https://hdl.handle.net/2117/456434,C,C
+730,2023,eng,Article,https://hdl.handle.net/2117/407752,C,C
+731,2024,eng,Article,https://hdl.handle.net/2117/421267,C,C
+732,2023,spa,Article,https://hdl.handle.net/2117/390470,C,C
+733,2024,eng,Article,https://hdl.handle.net/2117/451555,C,C
+734,2023,eng,Conference report,https://hdl.handle.net/2117/407056,C,C
+735,2023,eng,Article,https://hdl.handle.net/2117/393352,C,C
+736,2024,eng,Article,https://hdl.handle.net/2117/423807,C,C
+737,2023,eng,Article,https://hdl.handle.net/2117/396958,C,C
+738,2024,eng,Article,https://hdl.handle.net/2117/427929,C,C
+739,2022,eng,Article,https://hdl.handle.net/2117/366859,C,C
+740,2023,cat,Conference report,https://hdl.handle.net/2117/386598,D,C
+741,2023,eng,Conference lecture,https://hdl.handle.net/2117/406413,A1,B
+742,2024,spa,Conference lecture,https://hdl.handle.net/2117/422266,C,C
+743,2023,eng,Article,https://www.researchgate.net/publication/376676860_On_the_optimal_effective_stability_bounds_for_quasi-periodic_tori_of_finitely_differentiable_and_Gevrey_Hamiltonians,D,SR
+744,2025,eng,Article,https://arxiv.org/abs/2404.05542,D,SR
+745,2025,eng,Conference report,https://hdl.handle.net/2117/454484,D,A2
+746,2023,eng,Article,https://hdl.handle.net/2117/387709,C,C
+747,2025,eng,Article,https://hdl.handle.net/2117/426580,C,C
+748,2025,spa,Article,https://polipapers.upv.es/index.php/IA/article/view/23259/17378,D,SR
+749,2022,eng,Article,https://arxiv.org/abs/2209.05587,C,C
+750,2025,eng,Article,https://hdl.handle.net/2117/440007,C,C
+751,2025,eng,Article,https://hdl.handle.net/2117/428718,B,B
+752,2024,eng,Article,https://hdl.handle.net/2117/420447,C,C
+753,2024,eng,Article,https://hdl.handle.net/2117/413452,C,C
+754,2024,eng,Article,https://hdl.handle.net/2117/409589,C,C
+755,2022,eng,Article,https://hdl.handle.net/2117/357630,B,B
+756,2023,eng,Conference report,https://hdl.handle.net/2117/450890,C,C
+757,2025,eng,Article,https://hdl.handle.net/2117/460259,B,B
+758,2025,eng,Article,https://hdl.handle.net/2117/433676,C,C
+759,2024,eng,Article,https://hdl.handle.net/2117/409572,D,C
+760,2025,eng,Article,https://hdl.handle.net/2117/433261,C,C
+761,2024,eng,Article,https://arxiv.org/abs/2401.05742,C,C
+762,2023,eng,Article,https://hdl.handle.net/2117/394661,C,C
+763,2023,eng,Article,https://hdl.handle.net/2117/398135,C,C
+764,2023,eng,Conference lecture,https://hdl.handle.net/2117/397442,C,C
+765,2024,eng,Article,https://hdl.handle.net/2117/419906,C,C
+766,2024,eng,Conference lecture,https://hdl.handle.net/2117/409206,A1,A2
+767,2024,eng,Article,https://hdl.handle.net/2117/429053,C,C
+768,2023,eng,Article,https://hdl.handle.net/2117/391984,C,C
+769,2024,eng,Article,https://hdl.handle.net/2117/417788,C,C
+770,2024,eng,Article,https://hdl.handle.net/2117/411368,C,C
+771,2024,eng,Article,https://hdl.handle.net/2117/417424,C,C
+772,2023,eng,Conference report,https://hdl.handle.net/2117/390412,C,C
+773,2022,eng,Conference report,https://hdl.handle.net/2117/386000,A1,A2
+774,2024,eng,Conference report,https://hdl.handle.net/2117/421668,C,C
+775,2024,spa,Conference report,https://hdl.handle.net/2117/422759,C,C
+776,2022,eng,Article,https://hdl.handle.net/2117/386987,C,C
+777,2023,eng,Conference report,https://hdl.handle.net/2117/404985,C,C
+778,2023,eng,Article,https://hdl.handle.net/2117/405897,D,A1
+779,2024,eng,Article,https://hdl.handle.net/2117/423079,C,C
+780,2023,eng,Article,https://hdl.handle.net/2117/395832,C,C
+781,2023,eng,Article,https://hdl.handle.net/2117/393810,C,C
+782,2024,eng,Article,https://hdl.handle.net/2117/407290,C,C
+783,2024,eng,Article,https://arxiv.org/abs/2311.05299,D,SR
+784,2025,eng,Article,https://hdl.handle.net/2117/425729,C,C
+785,2025,eng,Article,https://ddd.uab.cat/record/320601,C,C
+786,2024,spa,Conference report,https://hdl.handle.net/2117/422775,C,C
+787,2023,eng,Article,https://hdl.handle.net/2117/381504,C,C
+788,2025,eng,Article,https://hdl.handle.net/2117/445194,C,C
+789,2023,eng,Article,https://hdl.handle.net/2117/388693,C,C
+790,2024,eng,Article,https://hdl.handle.net/2117/407699,C,C
+791,2023,eng,Article,https://hdl.handle.net/2117/399247,C,C
+792,2024,eng,Article,https://hdl.handle.net/2117/415322,C,C
+793,2025,eng,Article,https://hdl.handle.net/2117/465492,C,C
+794,2022,eng,Article,https://hdl.handle.net/2117/386135,C,C
+795,2024,eng,Article,https://hdl.handle.net/2117/429666,C,C
+796,2025,eng,Article,https://hdl.handle.net/2117/419460,C,C
+797,2023,eng,Conference report,https://hdl.handle.net/2117/387544,C,C
+798,2023,eng,Conference lecture,https://dialnet.unirioja.es/servlet/articulo?codigo=9198537,C,C
+799,2024,eng,Article,https://hdl.handle.net/2117/424800,C,C
+800,2024,eng,Conference lecture,https://hdl.handle.net/2117/412840,C,C
+801,2023,eng,Conference lecture,https://hdl.handle.net/2117/409134,C,C
+802,2024,eng,Article,https://hdl.handle.net/2117/420292,C,C
+803,2023,eng,Article,https://hdl.handle.net/2117/386726,D,A1
+804,2023,eng,Article,https://hdl.handle.net/2117/369044,C,C
+805,2025,eng,Article,https://hdl.handle.net/2117/446885,A2,A1
+806,2023,eng,Conference report,https://hdl.handle.net/2117/450888,C,C
+807,2024,eng,Article,https://hdl.handle.net/2117/415301,C,C
+808,2025,eng,Article,https://hdl.handle.net/2117/430022,C,C
+809,2025,eng,Article,https://hdl.handle.net/2117/462409,C,C
+810,2022,eng,Article,https://hdl.handle.net/2117/377297,C,C
+811,2024,eng,Article,https://hdl.handle.net/2117/420626,C,C
+812,2022,eng,Article,https://hdl.handle.net/2117/379645,C,C
+813,2023,eng,Article,https://hdl.handle.net/2117/387348,C,C
+814,2025,eng,Article,https://hdl.handle.net/2117/438819,C,C
+815,2025,cat,Conference lecture,https://hdl.handle.net/2117/423693,B,B
+816,2024,eng,Article,https://hdl.handle.net/2117/417039,C,C
+817,2023,eng,Article,https://hdl.handle.net/2117/404046,C,C
+818,2023,eng,Article,https://hdl.handle.net/2117/388098,C,C
+819,2023,spa,Conference report,https://hdl.handle.net/2117/404310,C,C
+820,2022,por,Conference report,https://hdl.handle.net/2117/395655,D,C
+821,2024,eng,Article,https://hdl.handle.net/2117/417372,C,C
+822,2022,spa,Article,https://hdl.handle.net/2117/386565,C,C
+823,2025,eng,Article,https://hdl.handle.net/2117/444517,C,C
+824,2024,eng,Article,https://hdl.handle.net/2117/407189,C,C
+825,2022,eng,Conference report,https://hdl.handle.net/2117/391288,D,A1
+826,2023,eng,Conference report,https://hdl.handle.net/2117/397982,C,C
+827,2024,eng,Article,https://hdl.handle.net/2117/413736,C,C
+828,2024,eng,Conference report,https://hdl.handle.net/2117/424533,C,C
+829,2023,eng,Conference lecture,https://hdl.handle.net/2117/409190,C,C
+830,2024,spa,Article,https://hdl.handle.net/2117/411199,C,C
+831,2023,eng,Article,https://hdl.handle.net/2117/406484,C,C
+832,2025,cat,Article,https://hdl.handle.net/2117/444925,C,C
+833,2024,eng,Conference lecture,https://hdl.handle.net/2117/412112,A2,B
+834,2025,eng,Article,https://hdl.handle.net/2117/426934,C,C
+835,2025,eng,Article,https://hdl.handle.net/2117/451733,C,C
+836,2024,eng,Article,https://hdl.handle.net/2117/425734,A1,A2
+837,2023,eng,Conference report,https://hdl.handle.net/2117/459496,C,C
+838,2023,eng,Conference report,https://hdl.handle.net/2117/396659,C,C
+839,2024,eng,Article,https://hdl.handle.net/2117/395116,A1,B
+840,2024,eng,Article,https://hdl.handle.net/2117/421126,C,C
+841,2022,eng,Conference report,https://hdl.handle.net/2117/383652,D,C
+842,2024,eng,Article,https://hdl.handle.net/2117/411269,C,C
+843,2024,eng,Conference report,https://hdl.handle.net/2117/424651,C,C
+844,2024,eng,Article,https://hdl.handle.net/2117/426482,C,C
+845,2024,eng,Article,https://hdl.handle.net/2117/413765,C,C
+846,2024,eng,Article,https://hdl.handle.net/2117/410276,C,C
+847,2023,eng,Article,https://hdl.handle.net/2117/407173,A2,A1
+848,2025,eng,Article,https://hdl.handle.net/2117/444074,D,SR
+849,2023,eng,Article,https://hdl.handle.net/2117/388192,C,C
+850,2022,eng,Article,https://hdl.handle.net/2117/377844,D,C
+851,2025,eng,Article,https://hdl.handle.net/2117/430698,A1,A1
+852,2023,por,Conference report,https://hdl.handle.net/2117/404334,C,C
+853,2024,eng,Article,https://hdl.handle.net/2117/410591,C,C
+854,2024,eng,Article,https://arxiv.org/abs/2407.17978,C,C
+855,2022,eng,Conference report,https://hdl.handle.net/2117/382977,D,C
+856,2025,spa,Conference lecture,https://hdl.handle.net/2117/423831,C,C
+857,2022,eng,Article,https://hdl.handle.net/2117/429916,C,C
+858,2024,eng,Conference report,https://hdl.handle.net/2117/428497,C,C
+859,2024,spa,Conference report,https://hdl.handle.net/2117/422742,A1,A1
+860,2024,eng,Article,https://westminsterresearch.westminster.ac.uk/item/w9x90/considering-expected-tma-holding-into-in-flight-trajectory-optimization,C,C
+861,2024,spa,Conference report,https://hdl.handle.net/2117/422774,B,B
+862,2024,spa,Conference lecture,https://hdl.handle.net/2117/420427,D,C
+863,2023,eng,Article,https://hdl.handle.net/2117/387193,C,C
+864,2022,eng,Article,https://hdl.handle.net/2117/376937,C,C
+865,2024,eng,Article,https://hdl.handle.net/2117/400634,C,C
+866,2023,eng,Article,https://hdl.handle.net/2117/394942,C,C
+867,2024,eng,Article,https://hdl.handle.net/2117/415867,C,C
+868,2023,eng,Article,https://hdl.handle.net/2117/395705,C,C
+869,2024,eng,Conference report,https://hdl.handle.net/2117/452572,C,C
+870,2025,eng,Article,https://hdl.handle.net/2117/431444,C,C
+871,2023,eng,Conference lecture,https://hdl.handle.net/2117/391854,C,C
+872,2025,eng,Article,https://hdl.handle.net/2117/438957,C,C
+873,2024,eng,Article,https://hdl.handle.net/2117/421550,C,C
+874,2024,eng,Conference report,https://hdl.handle.net/2117/409459,D,C
+875,2024,eng,Article,https://hdl.handle.net/2117/407768,C,C
+876,2024,spa,Article,https://hdl.handle.net/2117/407953,C,C
+877,2024,eng,Article,https://hdl.handle.net/2117/421880,C,C
+878,2025,eng,Article,https://hdl.handle.net/2117/444536,C,C
+879,2024,spa,Conference report,https://hdl.handle.net/2117/422756,C,C
+880,2023,eng,Conference report,https://hdl.handle.net/2117/409502,C,C
+881,2023,en|eng,Conference report,https://hdl.handle.net/2117/428204,C,C
+882,2025,eng,Article,https://hdl.handle.net/2117/420958,C,C
+883,2023,eng,Article,https://hdl.handle.net/2117/405954,C,C
+884,2024,eng,Conference report,https://hdl.handle.net/2117/425170,C,C
+885,2025,eng,Article,https://hdl.handle.net/2117/443680,C,C
+886,2025,eng,Article,https://hdl.handle.net/2117/426560,C,C
+887,2023,eng,Article,https://hdl.handle.net/2117/403441,C,C
+888,2024,eng,Article,https://hdl.handle.net/2117/414421,A1,A1
+889,2023,eng,Article,https://hdl.handle.net/2117/389689,C,C
+890,2024,por,Conference report,https://hdl.handle.net/2117/422783,C,C
+891,2024,spa,Article,https://hdl.handle.net/2117/423169,C,C
+892,2023,eng,Article,https://hdl.handle.net/2117/387757,B,B
+893,2024,eng,Article,https://hdl.handle.net/2117/411983,C,C
+894,2023,spa,Article,https://hdl.handle.net/2117/425831,B,B
+895,2022,eng,Conference report,https://hdl.handle.net/2117/386019,B,B
+896,2023,eng,Article,https://hdl.handle.net/2117/400932,C,C
+897,2023,eng,Article,https://hdl.handle.net/2117/387403,C,C
+898,2023,eng,Article,https://hdl.handle.net/2117/396355,C,C
+899,2024,eng,Article,https://www.researchgate.net/publication/377834406_Leveraging_Network_Data_Analytics_Function_and_Machine_Learning_for_Data_Collection_Resource_Optimization_Security_and_Privacy_in_6G_Networks,C,C
+900,2024,spa,Article,https://hdl.handle.net/2117/408109,D,C
+901,2025,eng,Article,https://hdl.handle.net/2117/451675,C,C
+902,2024,spa,Conference report,https://hdl.handle.net/2117/422740,C,C
+903,2023,eng,Article,https://hdl.handle.net/2117/393223,C,C
+904,2024,eng,Conference report,https://hdl.handle.net/2117/427487,C,C
+905,2023,spa,Article,https://hdl.handle.net/2117/404816,C,C
+906,2025,eng,Article,https://hdl.handle.net/2117/457190,C,C
+907,2023,eng,Article,https://hdl.handle.net/2117/395278,C,C
+908,2023,eng,Article,https://hdl.handle.net/2117/396442,C,C
+909,2025,eng,Article,https://hdl.handle.net/2117/479807,C,C
+910,2025,eng,Article,https://hdl.handle.net/2117/427575,C,C
+911,2025,eng,Article,https://hdl.handle.net/2117/433643,C,C
+912,2023,eng,Conference report,https://hdl.handle.net/2117/397966,C,C
+913,2023,eng,Conference report,https://hdl.handle.net/2117/404133,C,C
+914,2024,eng,Article,https://hdl.handle.net/2117/406872,C,C
+915,2025,eng,Article,https://arxiv.org/abs/2501.14333,C,C
+916,2023,eng,Conference report,https://hdl.handle.net/2117/393612,C,C
+917,2022,eng,Article,https://hdl.handle.net/2117/386176,A1,B
+918,2023,spa,Conference report,https://hdl.handle.net/2117/396156,A1,B
+919,2024,cat,Article,https://raco.cat/index.php/Ponencies,C,C
+920,2024,eng,Conference lecture,https://www.dropbox.com/scl/fi/jc6dpqy1hwckirb0vsyto/WWR5-Final-programm-June-2024.pdf?rlkey=o5y8ysjgtu5rltifh9tesacaj&e=1&dl=0,C,C
+921,2024,eng,Article,https://hdl.handle.net/2117/416522,C,C
+922,2022,eng,Article,https://hdl.handle.net/2117/377869,D,SR
+923,2024,eng,Article,https://arxiv.org/abs/2103.02986,C,C
+924,2022,eng,Article,https://hdl.handle.net/2117/379242,C,C
+925,2023,eng,Article,https://hdl.handle.net/2117/391623,C,C
+926,2023,eng,Article,https://hdl.handle.net/2117/406071,B,B
+927,2024,eng,Article,https://hdl.handle.net/2117/408611,C,C
+928,2022,eng,Article,https://hdl.handle.net/2117/386969,C,C
+929,2024,eng,Article,https://hdl.handle.net/2117/420826,C,C
+930,2024,eng,External research report|Conference report,https://ceur-ws.org/Vol-3906/paper2_WARN.pdf,C,C
+931,2023,eng,Article,https://hdl.handle.net/2117/367517,C,C
+932,2024,eng,Article,https://hdl.handle.net/2117/421330,C,C
+933,2023,eng,Article,https://hdl.handle.net/2117/393244,C,C
+934,2023,eng,Article,https://hdl.handle.net/2117/404824,C,C
+935,2025,eng,Article,https://raco.cat/index.php/SORT/article/view/9900375,C,C
+936,2024,eng,Article,https://hdl.handle.net/2117/410480,D,C
+937,2024,eng,Article,https://hdl.handle.net/2117/420787,C,C
+938,2022,spa,Conference report,https://hdl.handle.net/2117/375668,A1,B
+939,2023,eng,Conference report,https://hdl.handle.net/2117/401296,C,C
+940,2022,eng,Conference report,https://hdl.handle.net/2117/389466,B,B
+941,2023,eng,Conference report,https://hdl.handle.net/2117/401951,C,C
+942,2024,eng,Article,https://hdl.handle.net/2117/414271,C,C
+943,2022,eng,Article,https://hdl.handle.net/2117/375682,C,C
+944,2024,eng,Article,https://hdl.handle.net/2117/407758,C,C
+945,2022,eng,Conference report,https://hdl.handle.net/2117/384766,A1,B
+946,2025,eng,Article,https://hdl.handle.net/2117/429269,C,C
+947,2023,eng,Article,https://hdl.handle.net/2117/399556,C,C
+948,2023,eng,Article,https://hdl.handle.net/2117/394635,C,C
+949,2025,eng,Article,https://hdl.handle.net/2117/429422,B,B
+950,2024,eng,Article,https://hdl.handle.net/2117/419757,C,C
+951,2023,eng,Conference report,https://hdl.handle.net/2117/450804,C,C
+952,2023,eng,Conference report,https://hdl.handle.net/2117/405493,C,C
+953,2024,eng,Article,https://hdl.handle.net/2117/415650,C,C
+954,2023,eng,Article,https://hdl.handle.net/2117/391135,C,C
+955,2023,spa,Conference report,https://hdl.handle.net/2117/396122,C,C
+956,2022,eng,Article,https://arxiv.org/abs/2111.03003,D,C
+957,2024,cat,Article,https://cegracia.cat/butlletins/,C,C
+958,2024,eng,Article,https://hdl.handle.net/2117/411741,C,C
+959,2024,eng,Article,https://hdl.handle.net/2117/419496,D,SR
+960,2022,eng,Article,https://hdl.handle.net/2117/375671,C,C
+961,2025,spa,Article,https://hdl.handle.net/2117/449066,C,C
+962,2023,eng,Article,https://hdl.handle.net/2117/462011,C,C
+963,2024,eng,Article,https://hdl.handle.net/2117/409133,A1,B
+964,2024,eng,Article,https://hdl.handle.net/2117/411478,C,C
+965,2024,eng,Article,https://hdl.handle.net/2117/405192,C,C
+966,2024,eng,Article,https://hdl.handle.net/2117/427752,C,C
+967,2024,eng,Conference lecture,https://hdl.handle.net/2117/424129,C,C
+968,2023,eng,Article,https://hdl.handle.net/2117/403413,C,C
+969,2023,eng,Article,https://hdl.handle.net/2117/415483,C,C
+970,2023,eng,Conference lecture,https://hdl.handle.net/2117/408570,D,C
+971,2024,eng,Article,https://hdl.handle.net/2117/417698,C,C
+972,2022,eng,Article,https://hdl.handle.net/2117/377013,C,C
+973,2023,eng,Article,https://hdl.handle.net/2117/383635,C,C
+974,2025,eng,Article,https://www.preprints.org/frontend/manuscript/d43f3b36c730e449c3de8ca0c695f834/download_pub,B,B
+975,2025,eng,Article,https://arxiv.org/abs/2508.20904,C,C
+976,2023,eng,Article,https://hdl.handle.net/2117/387571,C,C
+977,2024,eng,Article,https://hdl.handle.net/2117/421534,C,C
+978,2025,eng,Article,https://hdl.handle.net/2117/442237,A2,A2
+979,2024,eng,Article,https://hdl.handle.net/2117/409897,C,C
+980,2023,eng,Article,https://hdl.handle.net/2117/394163,C,C
+981,2024,eng,Article,https://hdl.handle.net/2117/424560,C,C
+982,2025,eng,Article,https://hdl.handle.net/2117/446695,C,C
+983,2024,eng,Conference report,https://hdl.handle.net/2117/409467,C,C
+984,2022,eng,Article,https://hdl.handle.net/2117/384534,C,C
+985,2023,eng,Article,https://hdl.handle.net/2117/391833,C,C
+986,2024,eng,Article,https://arxiv.org/abs/2311.13734,B,B
+987,2023,eng,Conference report,https://hdl.handle.net/2117/406074,C,C
+988,2024,eng,Article,https://hdl.handle.net/2117/425470,C,C
+989,2024,eng,Article,https://hdl.handle.net/2117/423715,C,C
+990,2023,eng,Conference report,https://hdl.handle.net/2117/404255,B,B
+991,2023,eng,Article,https://hdl.handle.net/2117/406250,C,C
+992,2023,eng,Article,https://hdl.handle.net/2117/400587,C,C
+993,2025,eng,Article,https://hdl.handle.net/2117/431109,C,C
+994,2022,eng,Article,https://hdl.handle.net/2117/379235,C,C
+995,2025,eng,Article,https://hdl.handle.net/2117/441173,C,C
+996,2023,eng,Conference report,https://www.researchgate.net/publication/375701710_Active-Power_Voltage-Support_for_a_Microgrid_Under_Short-Circuits_Modelled_in_Complex_Valued_Domain,C,C
+997,2022,eng,Conference report,https://hdl.handle.net/2117/387703,C,C
+998,2024,eng,Article,https://hdl.handle.net/2117/415338,C,C
+999,2023,spa,Conference report,https://hdl.handle.net/2117/396120,A1,B
+1000,2024,eng,Article,https://hdl.handle.net/2117/424708,C,C
